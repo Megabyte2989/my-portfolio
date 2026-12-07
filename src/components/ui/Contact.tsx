@@ -1,4 +1,4 @@
-import { FaLinkedin, FaGithub, FaEnvelope, FaWhatsapp } from "react-icons/fa";
+import { FaLinkedin, FaGithub, FaEnvelope } from "react-icons/fa";
 import { m } from "framer-motion";
 
 const contacts = [
@@ -15,12 +15,7 @@ const contacts = [
   {
     name: "Email",
     icon: <FaEnvelope className="text-red-500" />,
-    link: "mailto:mayar.youness28@gmail.com",
-  },
-  {
-    name: "WhatsApp",
-    icon: <FaWhatsapp className="text-green-500" />,
-    link: "https://wa.me/201019741633",
+    link: "mailto:mayaryouness.da@gmail.com",
   },
 ];
 
